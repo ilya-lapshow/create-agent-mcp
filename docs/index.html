@@ -1,11 +1,28 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>Создай мне агента · Подключить MCP</title>
-<style>:root{color-scheme:dark;--accent:#b8a7ff}*{box-sizing:border-box}body{margin:0;background:#151b30;color:#f6f7ff;font:17px/1.5 system-ui,sans-serif;background-image:linear-gradient(#a6b0d509 1px,transparent 1px),linear-gradient(90deg,#a6b0d509 1px,transparent 1px);background-size:32px 32px}main{max-width:680px;margin:clamp(35px,10vh,110px) auto;padding:0 24px}h1{font-size:clamp(42px,8vw,72px);line-height:1;letter-spacing:-.055em;margin:0 0 24px}h1 span{display:block;color:var(--accent)}p{max-width:48ch;color:#c5cee3}a{display:inline-block;margin:12px 0;padding:13px 20px;border-radius:12px;background:var(--accent);color:#182438;text-decoration:none;font-weight:720}a:focus-visible{outline:3px solid white;outline-offset:4px}small{display:block;color:#aab8d2}</style></head>
+<meta name="referrer" content="no-referrer"><meta name="description" content="Создайте AI-помощника под работу вашей команды. Настройте самостоятельность, запустите в MCP, улучшайте по обратной связи и скачайте агента."><title>Создай мне агента · Подключить MCP</title>
+<style>
+:root{color-scheme:dark;--accent:#b8a7ff;--ink:#f6f7ff;--dim:#c5cee3}*{box-sizing:border-box}
+body{margin:0;background:#151b30;color:var(--ink);font:17px/1.5 system-ui,sans-serif;background-image:linear-gradient(#a6b0d509 1px,transparent 1px),linear-gradient(90deg,#a6b0d509 1px,transparent 1px);background-size:32px 32px}
+main{max-width:760px;margin:clamp(34px,7vh,76px) auto;padding:0 clamp(18px,4vw,36px) 36px}
+h1{font-size:clamp(42px,8vw,72px);line-height:1;letter-spacing:-.055em;margin:0 0 20px}h1 span{display:block;color:var(--accent)}
+h2{font-size:clamp(22px,4vw,29px);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}
+p,li,dd{color:var(--dim)}p{max-width:62ch}.lead{font-size:clamp(18px,3vw,22px);max-width:48ch}
+a{color:var(--accent)}a.cta{display:inline-block;margin:0 0 8px;padding:12px 19px;border-radius:12px;background:var(--accent);color:#182438;text-decoration:none;font-weight:720}
+a:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:4px}small{display:block;color:#aab8d2}
+section{margin-top:32px;padding-top:24px;border-top:1px solid #8794b64d}dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:0}
+dl div{padding:13px 15px;border:1px solid #8794b64d;border-radius:12px;background:#1a2138}dt{font-weight:680}dd{margin:4px 0 0}
+ol{padding-left:1.4em}li{margin:0 0 9px;padding-left:4px}details{margin-top:18px}summary{cursor:pointer;color:var(--accent);font-weight:640}code{overflow-wrap:anywhere;font-size:.92em}
+@media(max-width:480px){dl{grid-template-columns:1fr}}
+</style></head>
 <body><main><h1>Создай мне <span>агента</span></h1>
-<p>Войдите через GitHub и выберите приложение, в котором хотите работать.</p>
-<a href="https://mcp.avtostudio.io/access/v2/start?kind=agent">Войти через GitHub ↗</a>
-<small>Доступ на 24 часа без ограничения числа ответов. Чтобы продолжить после этого срока, откройте эту же карточку, войдите в тот же аккаунт GitHub и укажите прежний идентификатор проекта.</small>
-<details><summary>Как продлить подключение в моём клиенте?</summary><p>Откройте настройки уже добавленного MCP-сервера в VS Code или Cursor и авторизуйтесь снова.</p><p>Для Codex выполните <code>codex mcp login workshop-agent</code>.</p><p>Для Claude Code выполните <code>claude mcp login workshop-agent</code>.</p></details>
-</main></body></html>
+<p class="lead">Передайте агенту повторяющуюся работу и верните команде время. Опишите задачу своими словами, согласуйте пределы самостоятельности и сразу проверьте помощника на новом примере.</p><a class="cta" href="https://mcp.avtostudio.io/access/v2/start?kind=agent">Войти через GitHub ↗</a>
+<small>Выберите MCP-клиент после входа. Лицензия бессрочная, число сообщений не ограничено.</small>
+<section><h2>Как передать работу агенту</h2><dl><div><dt>Выбрать работу</dt><dd>Назовите получателя результата и покажите один типичный вход. Например, менеджер получает письмо поставщика, а ему нужна сводка обещанных сроков.</dd></div>
+<div><dt>Спроектировать автономность</dt><dd>Зафиксируйте, какие решения агент принимает сам, когда задаёт вопрос и какие действия требуют вашего согласия.</dd></div>
+<div><dt>Запустить на новом примере</dt><dd>Согласуйте черновик, соберите агента и передайте ему следующий рабочий случай прямо в MCP. Конфигурацию можно скачать отдельным файлом.</dd></div>
+<div><dt>Улучшать по обратной связи</dt><dd>Покажите, в какой строке агент ошибся и каким должен быть результат. Проверьте новую инструкцию, подтвердите сборку и повторите тест.</dd></div></dl></section>
+<section><h2>Готовый агент в вашем клиенте</h2><p>Согласованный агент обрабатывает переданный текст через <code>agent_run</code>. Команда <code>agent_export</code> возвращает файл <code>client-agent.json</code> для Claude Code. Доступ к почте, CRM и другим внешним системам настраивается и проверяется отдельно.</p><p>Поставщик обещал доставить ручки 22 декабря, а срок поставки петель оставил открытым. На проверке агент вернул две строки с цитатами и отметил, что дата для петель не указана. Менеджеру осталось уточнить один срок.</p></section>
+<details><summary>Как вернуться к своему проекту?</summary><p>Откройте ту же карточку, войдите в тот же аккаунт GitHub и укажите сохранённый идентификатор проекта. Если потребуется повторный вход, в VS Code или Cursor авторизуйтесь в настройках добавленного MCP-сервера.</p><p>Для Codex выполните <code>codex mcp login workshop-agent</code>, для Claude Code - <code>claude mcp login workshop-agent</code>.</p></details>
+<p><a href="https://github.com/ilya-lapshow/create-agent-mcp#readme">Инструкция и команды подключения ↗</a></p></main></body></html>
